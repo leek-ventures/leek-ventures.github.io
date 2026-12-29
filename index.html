@@ -3,60 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leek Ventures: games for iPhone</title>
-<meta name="description" content="Games for iPhone from Leek Ventures LLC: The Monkey Game: Banana Toss and Bloom: Petal Chain.">
+<title>Leek Ventures: 8 free phone games</title>
+<meta name="description" content="Free games for iPhone and Android: Monkey Game, Starputt, Bloom, Refract, Rollbreaker, Knock-On, Shadekeep and Bellwether.">
+<link rel="canonical" href="https://leek-ventures.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leek Ventures: 8 free phone games">
+<meta property="og:description" content="Free games for iPhone and Android: Monkey Game, Starputt, Bloom, Refract, Rollbreaker, Knock-On, Shadekeep and Bellwether.">
+<meta property="og:url" content="https://leek-ventures.github.io/">
+<meta property="og:image" content="https://leek-ventures.github.io/art/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd83d">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<style>
-:root{--bg:#f6f8f1;--fg:#1f2a1c;--muted:#5f6b58;--accent:#3f8f3a;--card:#fff;--line:#dfe6d6}
-@media (prefers-color-scheme:dark){:root{--bg:#141a12;--fg:#e9f0e2;--muted:#a7b39d;--accent:#7cc96f;--card:#1d241a;--line:#2f3a2a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-main{max-width:640px;margin:0 auto;padding:48px max(16px,env(safe-area-inset-left)) 32px}
-h1{font-size:2rem;line-height:1.15;margin:0 0 8px;text-wrap:balance}
-.tag{color:var(--muted);margin:0 0 28px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:20px}
-.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;padding:12px 20px;border-radius:10px}
-ul{padding-left:20px;margin:8px 0 0}
-a{color:var(--accent)}
-footer{color:var(--muted);font-size:14px;margin-top:32px}
-</style>
-<style>
-.game{display:flex;gap:16px;align-items:flex-start}
-.game img{border-radius:18px;flex:none}
-.game h2{font-size:1.2rem;margin:0 0 4px}
-.game p{margin:0 0 12px}
-.links a{margin-right:14px;white-space:nowrap}
-</style>
+<link rel="preload" href="fonts/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+// Put the visitor's own store first.
+{const u=navigator.userAgent,r=document.documentElement;
+if(/Android/i.test(u))r.className='on-droid';
+else if(/iPhone|iPad|iPod/.test(u)||(/Mac/.test(u)&&navigator.maxTouchPoints>1))r.className='on-ios'}
+</script>
 </head>
 <body>
+<header>
+<p>Leek Ventures</p>
+<h1>8 free phone games</h1>
+<p>Tap the one you came for.</p>
+</header>
 <main>
-<h1>Leek Ventures</h1>
-<p class="tag">Small strategy games for iPhone. Free to play, and they work with no signal.</p>
-<div class="card game">
-<img src="monkey/icon.png" width="80" height="80" alt="">
-<div>
-<h2>The Monkey Game: Banana Toss</h2>
-<p>A turn-based banana-throwing duel. Set your angle and power, read the wind, and lob bananas across the rooftops at the rival monkey.</p>
-<p class="links"><a class="btn" href="https://apps.apple.com/app/the-monkey-game-banana-toss/id6833137037">App Store</a> <a href="monkey/">About the game</a></p>
-</div>
-</div>
-<div class="card game">
-<img src="bloom/icon.png" width="80" height="80" alt="">
-<div>
-<h2>Bloom: Petal Chain</h2>
-<p>Chain-reaction garden strategy. Fill a bed and it blooms, throwing petals into every bed around it. One tap can set off a chain across the whole garden.</p>
-<p class="links"><a class="btn" href="https://apps.apple.com/app/bloom-petal-chain/id6833182612">App Store</a> <a href="bloom/">About the game</a></p>
-</div>
-</div>
-<div class="card">
-<strong>Help and policies</strong>
-<ul>
-<li><a href="https://equity-rank.com/apps/support">Support</a></li>
-<li><a href="https://equity-rank.com/apps/privacy">Privacy policy</a></li>
+<ul class="wall">
+<li><a class="monkey" href="#monkey"><img src="art/monkey.webp" width="720" height="480" alt=""><b>Monkey Game</b></a></li>
+<li><a class="starputt" href="#starputt"><img src="art/starputt.webp" width="720" height="480" alt=""><b>Starputt</b></a></li>
+<li><a class="bloom" href="#bloom"><img src="art/bloom.webp" width="720" height="480" alt=""><b>Bloom</b></a></li>
+<li><a class="refract" href="#refract"><img src="art/refract.webp" width="720" height="480" alt=""><b>Refract</b></a></li>
+<li><a class="rollbreaker" href="#rollbreaker"><img src="art/rollbreaker.webp" width="720" height="480" alt=""><b>Rollbreaker</b></a></li>
+<li><a class="knock-on" href="#knock-on"><img src="art/knock-on.webp" width="720" height="480" alt=""><b>Knock-On</b></a></li>
+<li><a class="shadekeep" href="#shadekeep"><img src="art/shadekeep.webp" width="720" height="480" alt=""><b>Shadekeep</b></a></li>
+<li><a class="bellwether" href="#bellwether"><img src="art/bellwether.webp" width="720" height="480" alt=""><b>Bellwether</b></a></li>
 </ul>
+<section id="monkey" class="monkey">
+<img src="art/monkey-play.webp" width="960" height="960" alt="A banana hits a monkey on a snowy hill for 54 damage" loading="lazy" decoding="async">
+<div>
+<h2>Monkey Game</h2>
+<p class="kind">Banana artillery for 1 or 2</p>
+<p>Pull back, read the wind and lob bananas at the other monkey. Take on the computer, or pass one phone to a friend.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/monkey-game-banana-artillery/id6833137037" aria-label="Monkey Game on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.monkeygame" aria-label="Monkey Game on Google Play"><b>Google Play</b><span>Android</span></a>
 </div>
-<footer>© 2026 Leek Ventures LLC, Independence, Missouri.</footer>
+</div>
+</section>
+<section id="starputt" class="starputt">
+<img src="art/starputt-play.webp" width="960" height="960" alt="A golf ball curves past two planets into the cup for a hole in one" loading="lazy" decoding="async">
+<div>
+<h2>Starputt</h2>
+<p class="kind">Space mini golf for 1 to 4</p>
+<p>Planets bend your putt, so the straight shot is rarely the best one. Pass one phone around and keep score.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/starputt-party-mini-golf/id6833202081" aria-label="Starputt on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.starputt" aria-label="Starputt on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="bloom" class="bloom">
+<img src="art/bloom-play.webp" width="960" height="960" alt="A hexagon garden split between pink and teal flowers, with a pink chain starting" loading="lazy" decoding="async">
+<div>
+<h2>Bloom</h2>
+<p class="kind">Chain-reaction strategy for 1 to 4</p>
+<p>Add a petal. A full flower bursts into every bed around it, and one tap can sweep the whole garden.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/bloom-strategy-board-game/id6833182612" aria-label="Bloom on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.bloom" aria-label="Bloom on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="refract" class="refract">
+<img src="art/refract-play.webp" width="960" height="960" alt="Cyan and magenta beams crossing a hexagon board of crystals and mirrors" loading="lazy" decoding="async">
+<div>
+<h2>Refract</h2>
+<p class="kind">Light puzzles and duels for 1 or 2</p>
+<p>Steer a beam with mirrors and prisms to light up crystals, and steal the ones your rival is holding.</p>
+<div class="get">
+<!-- Refract's daily puzzle goes here. When /refract/daily/ is live, remove this comment's markers:
+<a class="btn daily" href="refract/daily/"><b>Play today's puzzle</b><span>Free, in your browser</span></a>
+-->
+<a class="btn ios" href="https://apps.apple.com/app/refract-light-duel/id6833211566" aria-label="Refract on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.refract" aria-label="Refract on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="rollbreaker" class="rollbreaker">
+<img src="art/rollbreaker-play.webp" width="960" height="960" alt="The Ember Dragon behind three number seals, with a hand of cards below" loading="lazy" decoding="async">
+<div>
+<h2>Rollbreaker</h2>
+<p class="kind">Dice roguelike for 1</p>
+<p>Match your dice to a monster's seals to shatter it, then hit it while it reels. Ten floors down, a dragon waits.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/rollbreaker-dice-roguelike/id6833059500" aria-label="Rollbreaker on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.dicebound" aria-label="Rollbreaker on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="knock-on" class="knock-on">
+<img src="art/knock-on-play.webp" width="960" height="960" alt="A tiny purple city of towers joined by glowing cables, each with a share price" loading="lazy" decoding="async">
+<div>
+<h2>Knock-On</h2>
+<p class="kind">City trading game for 1</p>
+<p>Every tower is a company. News races down the cables between them, and you trade before it lands. Play money only.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/knock-on-city-market/id6844618430" aria-label="Knock-On on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.knockon" aria-label="Knock-On on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="shadekeep" class="shadekeep">
+<img src="art/shadekeep-play.webp" width="960" height="960" alt="Lantern light covers part of a maze while a line of shades walks around it" loading="lazy" decoding="async">
+<div>
+<h2>Shadekeep</h2>
+<p class="kind">Tower defense for 1</p>
+<p>Your towers can only hit what stands in the light, and the shades will take any dark way around it.</p>
+<div class="get">
+<a class="btn ios" href="https://apps.apple.com/app/shadekeep/id6833181605" aria-label="Shadekeep on the App Store"><b>App Store</b><span>iPhone and iPad</span></a>
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.lanternkeep" aria-label="Shadekeep on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+</div>
+</section>
+<section id="bellwether" class="bellwether">
+<img src="art/bellwether-play.webp" width="960" height="960" alt="The final chart, with the player ahead of three rivals" loading="lazy" decoding="async">
+<div>
+<h2>Bellwether</h2>
+<p class="kind">Stock market strategy for 1</p>
+<p>Ten rounds against three rivals who watch every trade you make. Finish with the most money. Play money only.</p>
+<div class="get">
+<a class="btn droid" href="https://play.google.com/store/apps/details?id=com.leekventures.bellwether" aria-label="Bellwether on Google Play"><b>Google Play</b><span>Android</span></a>
+</div>
+<p class="note">Android only for now.</p></div>
+</section>
 </main>
+<footer>
+<p><a href="https://www.equity-rank.com/apps/support">Support</a> <a href="https://www.equity-rank.com/apps/privacy">Privacy policy</a></p>
+<p>The games are free, with ads. Most also sell optional extras.</p>
+<p>© 2026 Leek Ventures LLC, Independence, Missouri</p>
+</footer>
 </body>
 </html>
